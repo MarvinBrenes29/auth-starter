@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% include "includes/navbar.html" %}
+
+  <main class="mx-auto max-w-5xl px-4 py-8">
+    {% block page_content %}{% endblock %}
+  </main>
+{% endblock %}

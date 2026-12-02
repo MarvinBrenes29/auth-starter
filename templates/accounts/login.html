@@ -1,0 +1,13 @@
+{% extends "auth_base.html" %}
+
+{% block title %}Login{% endblock %}
+{% block heading %}Welcome back{% endblock %}
+
+{% block form_content %}
+  {% include "includes/auth_form.html" with button_text="Log in" %}
+
+  <p class="mt-6 text-center text-sm text-slate-600">
+    Don't have an account?
+    <a href="{% url 'register' %}" class="font-medium text-blue-600 hover:underline">Sign up</a>
+  </p>
+{% endblock %}

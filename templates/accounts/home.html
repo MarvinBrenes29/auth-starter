@@ -1,0 +1,27 @@
+{% extends "app_base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block page_content %}
+<h1 class="text-2xl font-bold">Welcome, {{ user.username }}</h1>
+<p class="mt-1 text-slate-600">You are logged in. This is the starting point of your system.</p>
+
+<div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+  <div class="rounded-xl bg-white p-5 shadow">
+    <p class="text-sm text-slate-500">Username</p>
+    <p class="mt-1 font-semibold">{{ user.username }}</p>
+  </div>
+
+  <div class="rounded-xl bg-white p-5 shadow">
+    <p class="text-sm text-slate-500">Email</p>
+    <p class="mt-1 break-all font-semibold">{{ user.email }}</p>
+  </div>
+
+  <div class="rounded-xl bg-white p-5 shadow">
+    <p class="text-sm text-slate-500">Member since</p>
+    <p class="mt-1 font-semibold">{{ user.date_joined|date:"M d, Y" }}</p>
+  </div>
+
+</div>
+{% endblock %}
