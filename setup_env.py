@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent
 env_path = BASE_DIR / ".env"
 example_path = BASE_DIR / ".env.example"
 
-# Never overwrite an existing .env: it may hold a key already in use
+
 if env_path.exists():
     print(".env already exists, nothing to do.")
 else:

@@ -58,4 +58,4 @@ python manage.py test
 ## Reusing it in a new project
 
 Use this repository as a GitHub template (green "Use this template"
-button), then rename the project and add your own apps.
+button)
